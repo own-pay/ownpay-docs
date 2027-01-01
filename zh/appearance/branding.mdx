@@ -15,6 +15,8 @@ icon: "brush"
 3. 选择一个图片文件（PNG 或 SVG，建议尺寸 200×60 px）。
 4. 徽标会显示在结账页头部和发票 PDF 上。
 
+OwnPay 只接受仅包含普通绘图元素的 SVG 文件。如果 SVG 包含脚本、事件处理程序、链接、外部图片 URL 或无法解析的内容，OwnPay 会拒绝该文件。OwnPay 还会拒绝包含 DOCTYPE 或实体声明、外部样式表（`xml-stylesheet` 指令或 CSS `@import`），或使用 UTF-8、US-ASCII、ISO-8859-1 以外文本编码的 SVG。如果你的 SVG 被拒绝，请将其重新导出为普通 SVG，或改为上传 PNG。
+
 ## 设置品牌颜色 {#set-brand-colors}
 
 结账页面的外观由两种颜色决定：
